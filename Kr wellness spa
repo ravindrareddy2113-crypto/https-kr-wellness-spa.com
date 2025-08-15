@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KR Wellness Spa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="logo">KR Wellness Spa</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-text animate-fadeIn">
+      <h1>Relax • Refresh • Rejuvenate</h1>
+      <p>Your oasis of peace and wellness in the heart of the city.</p>
+      <a href="#booking" class="btn">Book Your Appointment</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2 class="section-title animate-slideUp">Our Services</h2>
+    <div class="service-list">
+      <div class="service animate-fadeUp">
+        <h3>Massage Therapy</h3>
+        <p>Relieve stress and enhance circulation with our expert massages.</p>
+      </div>
+      <div class="service animate-fadeUp delay-1">
+        <h3>Facial Treatments</h3>
+        <p>Revitalize your skin with natural and nourishing facial treatments.</p>
+      </div>
+      <div class="service animate-fadeUp delay-2">
+        <h3>Aromatherapy</h3>
+        <p>Relax your mind and body with calming essential oils.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2 class="section-title animate-slideUp">About Us</h2>
+    <p class="animate-fadeUp delay-1">
+      At KR Wellness Spa, we are dedicated to providing exceptional spa services
+      tailored to your personal needs. Our caring team ensures you leave feeling 
+      refreshed and renewed, inside and out.
+    </p>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="booking">
+    <h2 class="section-title animate-slideUp">Book Your Appointment</h2>
+    <form id="bookingForm" class="animate-fadeUp delay-1">
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <select required>
+        <option value="">Select Service</option>
+        <option>Massage Therapy</option>
+        <option>Facial Treatment</option>
+        <option>Aromatherapy</option>
+      </select>
+      <input type="date" required>
+      <button type="submit" class="btn">Submit Booking</button>
+    </form>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2 class="section-title animate-slideUp">Contact Us</h2>
+    <p class="animate-fadeUp delay-1">📧 info@krwellnessspa.com</p>
+    <p class="animate-fadeUp delay-2">📞 +91 98765 43210</p>
+    <p class="animate-fadeUp delay-3">📍 Mumbai, India</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 KR Wellness Spa. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
